@@ -23,8 +23,15 @@ My PhD studied faults in deep neural networks and transformers, and how to detec
 | [Hessian analysis](https://github.com/SigmaJahan/hessian-attention-fault-diagnosis) | Uses Hessian curvature to find fault-prone components in attention-based models. | FSE 2025 |
 | [Bug localization in deep learning](https://github.com/SigmaJahan/deep-learning-bug-localization) | Studies why bug localization is harder in deep learning systems, using 2,365 deep learning bugs and 2,913 traditional software bugs. | EMSE 2025 |
 | [Duplicate bug reports](https://github.com/SigmaJahan/duplicate-bug-report-dissimilarity) | Studies how textual dissimilarity affects duplicate bug report detection. | SANER 2023 |
+| [IoT botnet detection](https://github.com/SigmaJahan/iot-botnet-detection-ica) | Detects botnet traffic from IoT devices with Independent Component Analysis and a Random Forest classifier, tested on the N-BaIoT and IoT-23 datasets. | JICT 2022 |
 
 The full publication list is on [Google Scholar](https://scholar.google.ca/citations?user=aLJipyEAAAAJ&hl=en).
+
+## Open source
+
+| Project | What it does |
+|---|---|
+| [DeFacto](https://github.com/SigmaJahan/defacto-eval) | Checks whether an LLM evaluation result holds up. It detects benchmark leakage, measures how reliable an LLM judge or reward model is, flags reward hacking and score drift, and writes audit reports mapped to NIST AI RMF, OSFI E-23 and the EU AI Act. It needs only NumPy. Install it with `pip install defacto-eval`. |
 
 ## Tools I use
 
