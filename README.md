@@ -15,14 +15,14 @@ My PhD studied faults in deep neural networks and transformers, and how to detec
 | Project | What it does | Venue |
 |---|---|---|
 | [DEFault++](https://github.com/SigmaJahan/DEFaultplusplus-Transformer-Debugging) | Detects and diagnoses faults in transformer models. Its benchmark of 5,556 labeled training runs took 54,850 fine-tuning runs (about 27,000 GPU-hours on A100 and H100) across seven pretrained transformers. | TOSEM (under review) |
-| [Attention fault taxonomy](https://github.com/SigmaJahan/Taxonomy-of-Faults-ABNN) | Classifies 555 real faults in attention-based models from 96 projects and 10 frameworks. | ICSE 2026 |
-| [ROBIN](https://github.com/SigmaJahan/robin-artifact-icsme2026) | Finds the attention heads that carry social bias in language models and removes a small bias subspace at inference. It cut BERT's WinoBias gap from 45.97 to 19.14. | ICSME 2026 |
+| [Attention fault taxonomy](https://github.com/SigmaJahan/attention-fault-taxonomy) | Classifies 555 real faults in attention-based models from 96 projects and 10 frameworks. | ICSE 2026 |
+| [ROBIN](https://github.com/SigmaJahan/robin-attention-bias-repair) | Finds the attention heads that carry social bias in language models and removes a small bias subspace at inference. It cut BERT's WinoBias gap from 45.97 to 19.14. | ICSME 2026 |
 | [Deep4ge](https://github.com/SigmaJahan/deep4ge) | Dataset of 14,227 training logs from mutated deep learning programs, labeled across 7 fault categories. | ICSME 2026 |
 | [Evaluation-strategy gap](https://github.com/SigmaJahan/Evaluation-Strategy-Gap-Study) | Measures how cross-program evaluation changes the reported accuracy of fault-diagnosis models. | ICSME 2026 |
 | [DEFault](https://github.com/SigmaJahan/DEFault-DNN-Debugging) | Detects and diagnoses faults in deep neural network programs and explains the root cause with SHAP. Try the [live tool](https://default-ai.com/). | ICSE 2025 |
-| [Hessian analysis](https://github.com/SigmaJahan/Hessian_Analysis_ABNN) | Uses Hessian curvature to find fault-prone components in attention-based models. | FSE 2025 |
-| [Bug localization in deep learning](https://github.com/SigmaJahan/Bug-Localization-Challenges-DL) | Studies why bug localization is harder in deep learning systems, using 2,365 deep learning bugs and 2,913 traditional software bugs. | EMSE 2025 |
-| [Duplicate bug reports](https://github.com/SigmaJahan/Textual-Dissimilarity-Analysis-for-Duplicate-Bug-Report-Detection) | Studies how textual dissimilarity affects duplicate bug report detection. | SANER 2023 |
+| [Hessian analysis](https://github.com/SigmaJahan/hessian-attention-fault-diagnosis) | Uses Hessian curvature to find fault-prone components in attention-based models. | FSE 2025 |
+| [Bug localization in deep learning](https://github.com/SigmaJahan/deep-learning-bug-localization) | Studies why bug localization is harder in deep learning systems, using 2,365 deep learning bugs and 2,913 traditional software bugs. | EMSE 2025 |
+| [Duplicate bug reports](https://github.com/SigmaJahan/duplicate-bug-report-dissimilarity) | Studies how textual dissimilarity affects duplicate bug report detection. | SANER 2023 |
 
 The full publication list is on [Google Scholar](https://scholar.google.ca/citations?user=aLJipyEAAAAJ&hl=en).
 
