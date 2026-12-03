@@ -14,7 +14,7 @@ My PhD studied faults in deep neural networks and transformers, and how to detec
 
 | Project | What it does | Venue |
 |---|---|---|
-| [DEFault++](https://github.com/SigmaJahan/DEFaultplusplus-Transformer-Debugging) | Detects and diagnoses faults in transformer models. Its benchmark of 5,556 labeled training runs took 54,850 fine-tuning runs (about 27,000 GPU-hours on A100 and H100) across seven pretrained transformers. | TOSEM (under review) |
+| [DEFault++](https://github.com/SigmaJahan/DEFaultpp-Transformer-Debugging) | Detects and diagnoses faults in transformer models. Its benchmark of 5,556 labeled training runs took 54,850 fine-tuning runs (about 27,000 GPU-hours on A100 and H100) across seven pretrained transformers. | TOSEM (under review) |
 | [Attention fault taxonomy](https://github.com/SigmaJahan/attention-fault-taxonomy) | Classifies 555 real faults in attention-based models from 96 projects and 10 frameworks. | ICSE 2026 |
 | [ROBIN](https://github.com/SigmaJahan/robin-attention-bias-repair) | Finds the attention heads that carry social bias in language models and removes a small bias subspace at inference. It cut BERT's WinoBias gap from 45.97 to 19.14. | ICSME 2026 |
 | [Deep4ge](https://github.com/SigmaJahan/deep4ge) | Dataset of 14,227 training logs from mutated deep learning programs, labeled across 7 fault categories. | ICSME 2026 |
@@ -31,7 +31,7 @@ The full publication list is on [Google Scholar](https://scholar.google.ca/citat
 
 | Project | What it does |
 |---|---|
-| [DeFacto](https://github.com/SigmaJahan/defacto-eval) | Checks whether an LLM evaluation result holds up. It detects benchmark leakage, measures how reliable an LLM judge or reward model is, flags reward hacking and score drift, and writes audit reports mapped to NIST AI RMF, OSFI E-23 and the EU AI Act. It needs only NumPy. Install it with `pip install defacto-eval`. |
+| [DeFacto](https://github.com/SigmaJahan/defacto-eval) | Tests whether an LLM evaluation result is valid. It detects benchmark leakage, measures how reliable an LLM judge or reward model is, flags reward hacking and score drift, and writes audit reports mapped to NIST AI RMF, OSFI E-23 and the EU AI Act. It needs only NumPy. Install it with `pip install defacto-eval`. |
 
 ## Tools I use
 
