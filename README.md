@@ -6,7 +6,7 @@ I lead AI research at [Arken Innovations](https://thearken.com/) and co-founded 
 
 **Head of AI Research, Arken Innovations.** I lead AI research for regulated domains such as maritime and defense. A regulatory claim holds only under scope conditions like vessel class, jurisdiction, regulation revision and effective date, so a correctly cited answer can still be wrong for the case at hand. I design the checks that test whether the evidence applies before the system answers, and the system abstains when that test fails. I also design the evaluation and production monitoring around the trade-off between risk and coverage.
 
-**Co-founder and CEO, ScholarPanel.** ScholarPanel builds an engine that evaluates human understanding through open-ended questioning, the way an expert examiner does. Language models interpret each answer. Separate decision logic records the evidence against the stated criteria and decides what to ask next.
+**Co-founder and CEO, [ScholarPanel](https://scholarpanel.com/).** ScholarPanel builds an engine that evaluates human understanding through open-ended questioning, the way an expert examiner does. Language models interpret each answer. Separate decision logic records the evidence against the stated criteria and decides what to ask next. One of our products, [Preparazzi](https://preparazzi.ai/), uses the engine to prepare people for high-stakes assessments such as a thesis defense, a job talk or a faculty interview.
 
 ## Research
 
