@@ -10,7 +10,7 @@ I lead AI research at [Arken Innovations](https://thearken.com/) and co-founded 
 
 ## Research
 
-My PhD studied faults in deep neural networks and transformers, and how to detect, diagnose and repair them. The code and data behind each paper are public.
+My research covers software reliability and machine learning, with a focus on detecting, diagnosing and repairing faults in deep neural networks and transformers. The code and data behind each paper are public.
 
 | Project | What it does | Venue |
 |---|---|---|
