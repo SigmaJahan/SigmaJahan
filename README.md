@@ -1,10 +1,10 @@
 # Sigma Jahan
 
-I lead AI research at [Arken Innovations](https://thearken.com/) and co-founded [ScholarPanel](https://scholarpanel.com). I earned my PhD in Computer Science at Dalhousie University in 2026. My work asks why AI systems fail, how to catch failures that look like correct output, and how to evaluate models so the reported numbers hold up.
+I study how AI fails, and I help people decide when to trust it. I earned my PhD in Computer Science at Dalhousie University in 2026, led AI research at [Arken Innovations](https://thearken.com/) and co-founded [ScholarPanel](https://scholarpanel.com). My work asks why AI systems fail, how to catch failures that look like correct output, and how to evaluate models so the reported numbers hold up.
 
-## Now
+## Industry work
 
-**Head of AI Research, Arken Innovations.** I lead AI research for regulated domains such as maritime and defense. A regulatory claim holds only under scope conditions like vessel class, jurisdiction, regulation revision and effective date, so a correctly cited answer can still be wrong for the case at hand. I design the checks that test whether the evidence applies before the system answers, and the system abstains when that test fails. I also design the evaluation and production monitoring around the trade-off between risk and coverage.
+**Head of AI Research, Arken Innovations.** I led AI research for regulated domains such as maritime and defense. A regulatory claim holds only under scope conditions like vessel class, jurisdiction, regulation revision and effective date, so a correctly cited answer can still be wrong for the case at hand. I designed the checks that tested whether the evidence applied before the system answered, and the system abstained when that test failed. I also designed the evaluation and production monitoring around the trade-off between risk and coverage.
 
 **Co-founder and CEO, [ScholarPanel](https://scholarpanel.com/).** ScholarPanel builds systems that evaluate how well a person understands a subject. Our engine turns an evaluation's goals and criteria into an adaptive conversation that asks a question, reads the answer, records the evidence and decides what to ask next. Language models read each answer, and separate decision logic makes each judgment, so every decision can be audited and the same engine works across domains. Our first product, [Preparazzi](https://preparazzi.ai/), is now live and helps people prepare for high-stakes assessments such as a thesis defense, a job talk or a faculty interview.
 
