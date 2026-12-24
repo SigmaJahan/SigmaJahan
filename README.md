@@ -6,8 +6,6 @@ I got my PhD in Computer Science at Dalhousie University in 2026. I worked as th
 
 **Head of AI Research, Arken Innovations.** I led AI research for regulated industries such as maritime and defense. A regulatory claim holds only under scope conditions like vessel class, jurisdiction, regulation revision and effective date, so a correctly cited answer can still be wrong for the case at hand. I designed the checks that tested whether the evidence applied before the system answered, and the system abstained when that test failed. I also designed the evaluation and production monitoring around the trade-off between risk and coverage. -->
 
-<!-- **Co-founder and CEO, [ScholarPanel](https://scholarpanel.com/).** ScholarPanel builds systems that evaluate how well a person understands a subject. Our engine turns an evaluation's goals and criteria into an adaptive conversation that asks a question, reads the answer, records the evidence and decides what to ask next. Language models read each answer, and separate decision logic makes each judgment, so every decision can be audited and the same engine works across domains. Our first product, [Preparazzi](https://preparazzi.ai/), is now live and helps people prepare for high-stakes assessments such as a thesis defense, a job talk or a faculty interview. -->
-
 ## Research
 
 My research covers software reliability and machine learning, with a focus on detecting, diagnosing and repairing faults in deep neural networks and transformers. The code and data behind each paper are public.
